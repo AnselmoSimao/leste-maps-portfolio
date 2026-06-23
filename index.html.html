@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anselmo Simão - Consultor de Presença Digital | Leste Maps</title>
+<meta name="description" content="Anselmo Simão, Consultor de Presença Digital na Leste Maps. Ajudamos negócios em Angola a aparecerem no Google Maps, gerir avaliações e conquistar mais clientes.">
+<meta property="og:title" content="Anselmo Simão - Consultor de Presença Digital">
+<meta property="og:description" content="Mais visibilidade. Mais clientes. Colocamos o seu negócio no mapa.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0D1B4B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0D1B4B;
+    --navy-mid:#1A2E6F;
+    --navy-darker:#0A1538;
+    --green-brand:#3DB54A;
+    --green-light:#5DCF5A;
+    --white:#FFFFFF;
+    --grey-soft:#E8EDF5;
+    --red-dark:#4B1010;
+    --red-accent:#FF6B6B;
+    --green-dark:#0D3B1A;
+    --max-w:1180px;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+
+  html{scroll-behavior:smooth}
+
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--navy-deep);
+    background:var(--white);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+
+  img,svg{display:block}
+
+  a{text-decoration:none}
+
+  .wrap{
+    max-width:var(--max-w);
+    margin:0 auto;
+    padding:0 48px;
+  }
+
+  /* ===================== HERO ===================== */
+  .hero{
+    position:relative;
+    background:linear-gradient(135deg, var(--navy-deep) 0%, var(--navy-mid) 100%);
+    overflow:hidden;
+    padding:84px 0 96px;
+  }
+
+  /* fundo "cidade digital" animado */
+  .hero-digital-bg{
+    position:absolute;
+    inset:0;
+    z-index:0;
+    overflow:hidden;
+    pointer-events:none;
+  }
+
+  .grid-lines{
+    position:absolute;
+    inset:0;
+    opacity:0.55;
+    background-image:
+      linear-gradient(rgba(61,181,74,0.10) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(61,181,74,0.10) 1px, transparent 1px);
+    background-size:46px 46px;
+    -webkit-mask-image:radial-gradient(ellipse 70% 90% at 78% 45%, #000 0%, transparent 72%);
+    mask-image:radial-gradient(ellipse 70% 90% at 78% 45%, #000 0%, transparent 72%);
+    animation:grid-drift 18s linear infinite;
+  }
+  @keyframes grid-drift{
+    0%{background-position:0 0, 0 0}
+    100%{background-position:46px 46px, 46px 46px}
+  }
+
+  .skyline{
+    position:absolute;
+    bottom:0;
+    left:0;
+    right:0;
+    height:46%;
+    opacity:0.16;
+  }
+
+  .pulse-rings{
+    position:absolute;
+    top:38%;
+    right:9%;
+    width:1px;
+    height:1px;
+  }
+  .pulse-rings span{
+    position:absolute;
+    top:0;left:0;
+    border:1px solid var(--green-brand);
+    border-radius:50%;
+    transform:translate(-50%,-50%);
+    animation:ring-expand 3.6s ease-out infinite;
+    opacity:0;
+  }
+  .pulse-rings span:nth-child(1){animation-delay:0s}
+  .pulse-rings span:nth-child(2){animation-delay:1.2s}
+  .pulse-rings span:nth-child(3){animation-delay:2.4s}
+  @keyframes ring-expand{
+    0%{width:20px;height:20px;opacity:0.55}
+    100%{width:480px;height:480px;opacity:0}
+  }
+
+  .hero-pin-bg{
+    position:absolute;
+    top:42%;
+    right:9%;
+    transform:translate(50%,-50%);
+    opacity:0.85;
+    width:230px;
+    height:auto;
+    pointer-events:none;
+    z-index:1;
+    filter:drop-shadow(0 0 26px rgba(61,181,74,0.45));
+    animation:pin-float 4.5s ease-in-out infinite;
+  }
+  @keyframes pin-float{
+    0%,100%{transform:translate(50%,-50%) translateY(0)}
+    50%{transform:translate(50%,-50%) translateY(-10px)}
+  }
+
+  .hero-inner{
+    position:relative;
+    z-index:1;
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+  }
+
+  .hero-body{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:48px;
+  }
+
+  .hero-text{flex:1;max-width:640px}
+
+  .brand-lockup{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+    width:100%;
+    margin-bottom:48px;
+  }
+
+  .brand-pin{width:72px;height:88px;flex-shrink:0}
+
+  .brand-name{
+    font-family:'Montserrat',sans-serif;
+    font-weight:900;
+    font-size:42px;
+    line-height:1.0;
+    letter-spacing:2px;
+  }
+  .brand-name .leste{color:var(--white)}
+  .brand-name .maps{color:var(--green-brand)}
+
+  .hero-name{
+    font-family:'Montserrat',sans-serif;
+    font-weight:800;
+    font-size:46px;
+    color:var(--white);
+    line-height:1.15;
+    margin-bottom:10px;
+    letter-spacing:-0.5px;
+  }
+
+  .hero-role{
+    font-size:18px;
+    font-weight:600;
+    color:var(--green-brand);
+    margin-bottom:22px;
+    letter-spacing:0.3px;
+  }
+
+  .hero-tagline{
+    font-size:16px;
+    font-style:italic;
+    color:var(--grey-soft);
+    opacity:0.85;
+    max-width:440px;
+    margin-bottom:36px;
+  }
+
+  .hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:15px;
+    padding:15px 30px;
+    border-radius:10px;
+    transition:transform 0.15s ease, opacity 0.15s ease;
+  }
+  .btn:hover{transform:translateY(-2px)}
+
+  .btn-primary{
+    background:var(--green-brand);
+    color:var(--navy-deep);
+  }
+  .btn-primary:hover{background:var(--green-light)}
+
+  .btn-outline{
+    border:1.5px solid rgba(255,255,255,0.35);
+    color:var(--white);
+  }
+  .btn-outline:hover{border-color:var(--green-brand);color:var(--green-brand)}
+
+  .hero-visual{
+    flex-shrink:0;
+    width:260px;
+  }
+
+  /* ===================== SERVICES ===================== */
+  .services{
+    background:var(--grey-soft);
+    padding:64px 0;
+  }
+
+  .section-label{
+    font-family:'Montserrat',sans-serif;
+    font-size:13px;
+    font-weight:700;
+    color:var(--navy-mid);
+    letter-spacing:2.5px;
+    text-transform:uppercase;
+    margin-bottom:8px;
+  }
+
+  .section-title{
+    font-family:'Montserrat',sans-serif;
+    font-size:28px;
+    font-weight:800;
+    color:var(--navy-deep);
+    margin-bottom:36px;
+  }
+
+  .services-grid{
+    display:grid;
+    grid-template-columns:repeat(5, 1fr);
+    gap:16px;
+  }
+
+  .service-card{
+    background:var(--navy-mid);
+    color:var(--white);
+    border-radius:14px;
+    padding:22px 16px;
+    text-align:center;
+    transition:transform 0.2s ease;
+  }
+  .service-card:hover{transform:translateY(-4px)}
+
+  .service-icon{
+    width:34px;
+    height:34px;
+    margin:0 auto 14px;
+    color:var(--green-brand);
+  }
+
+  .service-name{
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:14px;
+    margin-bottom:6px;
+  }
+
+  .service-desc{
+    font-size:12px;
+    color:var(--grey-soft);
+    opacity:0.75;
+  }
+
+  /* ===================== CASES ===================== */
+  .cases{
+    background:var(--navy-deep);
+    padding:80px 0;
+  }
+
+  .cases-header{
+    text-align:center;
+    max-width:560px;
+    margin:0 auto 56px;
+  }
+
+  .cases .section-label{color:var(--green-brand);text-align:center}
+  .cases-title{
+    font-family:'Montserrat',sans-serif;
+    font-size:34px;
+    font-weight:800;
+    color:var(--white);
+    margin-bottom:14px;
+  }
+  .cases-sub{
+    font-size:16px;
+    color:var(--grey-soft);
+    opacity:0.7;
+  }
+
+  .cases-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:28px;
+  }
+
+  .case-card{
+    background:var(--navy-mid);
+    border-radius:18px;
+    padding:30px 26px;
+    position:relative;
+    overflow:hidden;
+    opacity:0;
+    transform:translateY(32px);
+    transition:opacity 0.6s ease, transform 0.6s ease;
+  }
+  .case-card.visible{opacity:1;transform:translateY(0)}
+
+  .case-pin-bg{
+    position:absolute;
+    bottom:-30px;
+    right:-30px;
+    width:180px;
+    opacity:0.05;
+    z-index:0;
+  }
+
+  .case-content{position:relative;z-index:1}
+
+  .case-badge{
+    display:inline-block;
+    font-family:'Montserrat',sans-serif;
+    font-size:11px;
+    font-weight:700;
+    color:var(--green-brand);
+    background:rgba(61,181,74,0.12);
+    border:1px solid rgba(61,181,74,0.3);
+    padding:4px 12px;
+    border-radius:999px;
+    letter-spacing:1px;
+    margin-bottom:14px;
+  }
+
+  .case-name{
+    font-family:'Montserrat',sans-serif;
+    font-size:19px;
+    font-weight:700;
+    color:var(--white);
+    margin-bottom:3px;
+  }
+
+  .case-sector{
+    font-size:12px;
+    color:var(--grey-soft);
+    opacity:0.6;
+    margin-bottom:22px;
+  }
+
+  .before-after{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+    margin-bottom:18px;
+  }
+
+  .ba-box{border-radius:12px;padding:16px 14px}
+  .ba-box.before{background:rgba(75,16,16,0.7);border:1px solid rgba(255,107,107,0.25)}
+  .ba-box.after{background:rgba(13,59,26,0.7);border:1px solid rgba(61,181,74,0.3)}
+
+  .ba-label{
+    font-family:'Montserrat',sans-serif;
+    font-size:10px;
+    font-weight:700;
+    letter-spacing:1.5px;
+    margin-bottom:10px;
+    display:flex;
+    align-items:center;
+    gap:6px;
+  }
+  .ba-box.before .ba-label{color:var(--red-accent)}
+  .ba-box.after .ba-label{color:var(--green-brand)}
+
+  .ba-item{
+    font-size:12px;
+    color:var(--grey-soft);
+    opacity:0.9;
+    margin-bottom:6px;
+    line-height:1.45;
+    padding-left:14px;
+    position:relative;
+  }
+  .ba-item:before{
+    content:'';
+    position:absolute;
+    left:0;
+    top:6px;
+    width:5px;
+    height:5px;
+    border-radius:50%;
+  }
+  .ba-box.before .ba-item:before{background:var(--red-accent)}
+  .ba-box.after .ba-item:before{background:var(--green-brand)}
+
+  .arrow-divider{
+    text-align:center;
+    color:var(--green-brand);
+    margin-bottom:6px;
+    animation:pulse 2s ease-in-out infinite;
+  }
+  .arrow-divider svg{width:26px;height:26px;margin:0 auto}
+
+  @keyframes pulse{
+    0%,100%{opacity:0.5;transform:scale(1)}
+    50%{opacity:1;transform:scale(1.12)}
+  }
+
+  .metric{text-align:center;padding-top:8px;border-top:1px solid rgba(255,255,255,0.08)}
+  .metric-num{
+    font-family:'Montserrat',sans-serif;
+    font-size:38px;
+    font-weight:900;
+    color:var(--green-brand);
+    line-height:1;
+  }
+  .metric-desc{
+    font-size:12px;
+    color:var(--grey-soft);
+    opacity:0.65;
+    margin-top:6px;
+  }
+
+  /* ===================== PLANOS ===================== */
+  .plans{
+    background:var(--grey-soft);
+    padding:80px 0;
+  }
+
+  .plans-header{
+    text-align:center;
+    max-width:560px;
+    margin:0 auto 48px;
+  }
+
+  .plans .section-label{color:var(--navy-mid);text-align:center}
+  .plans-title{
+    font-family:'Montserrat',sans-serif;
+    font-size:32px;
+    font-weight:800;
+    color:var(--navy-deep);
+    margin-bottom:12px;
+  }
+  .plans-sub{
+    font-size:15px;
+    color:var(--navy-mid);
+    opacity:0.7;
+  }
+
+  .plans-grid{
+    display:grid;
+    grid-template-columns:repeat(3, 1fr);
+    gap:24px;
+    align-items:stretch;
+  }
+
+  .plan-card{
+    background:var(--white);
+    border-radius:16px;
+    border:1px solid rgba(13,27,75,0.08);
+    padding:30px 26px;
+    display:flex;
+    flex-direction:column;
+  }
+
+  .plan-card.featured{
+    border:2px solid var(--green-brand);
+    position:relative;
+    box-shadow:0 18px 36px rgba(13,27,75,0.10);
+  }
+
+  .plan-featured-badge{
+    position:absolute;
+    top:-13px;
+    left:50%;
+    transform:translateX(-50%);
+    background:var(--green-brand);
+    color:var(--navy-deep);
+    font-family:'Montserrat',sans-serif;
+    font-size:11px;
+    font-weight:700;
+    padding:5px 16px;
+    border-radius:999px;
+    letter-spacing:0.5px;
+    white-space:nowrap;
+  }
+
+  .plan-name{
+    font-family:'Montserrat',sans-serif;
+    font-size:19px;
+    font-weight:700;
+    color:var(--navy-deep);
+    margin-bottom:8px;
+  }
+
+  .plan-price{
+    font-family:'Montserrat',sans-serif;
+    font-size:26px;
+    font-weight:800;
+    color:var(--green-brand);
+    margin-bottom:20px;
+  }
+  .plan-price span{font-size:13px;font-weight:500;color:var(--navy-mid);opacity:0.6}
+
+  .plan-features{flex:1;margin-bottom:24px}
+
+  .plan-feature{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    font-size:13px;
+    color:var(--navy-deep);
+    opacity:0.85;
+    margin-bottom:12px;
+    line-height:1.5;
+  }
+  .plan-feature svg{
+    width:16px;height:16px;
+    flex-shrink:0;
+    margin-top:1px;
+    color:var(--green-brand);
+  }
+
+  .plan-feature.inherited{opacity:0.55;font-style:italic}
+
+  .plan-cta{
+    display:block;
+    text-align:center;
+    font-family:'Montserrat',sans-serif;
+    font-weight:700;
+    font-size:13px;
+    padding:13px;
+    border-radius:9px;
+    border:1.5px solid var(--navy-mid);
+    color:var(--navy-mid);
+    transition:all 0.15s ease;
+  }
+  .plan-card.featured .plan-cta{
+    background:var(--green-brand);
+    border-color:var(--green-brand);
+    color:var(--navy-deep);
+  }
+  .plan-cta:hover{opacity:0.85}
+
+  /* ===================== CTA ===================== */
+  .cta{
+    background:var(--navy-mid);
+    padding:88px 0;
+    position:relative;
+    overflow:hidden;
+  }
+
+  .cta-pin-bg{
+    position:absolute;
+    top:50%;
+    left:-60px;
+    transform:translateY(-50%);
+    width:380px;
+    opacity:0.05;
+    z-index:0;
+  }
+
+  .cta-inner{
+    position:relative;
+    z-index:1;
+    text-align:center;
+    max-width:560px;
+    margin:0 auto;
+  }
+
+  .cta-title{
+    font-family:'Montserrat',sans-serif;
+    font-size:32px;
+    font-weight:800;
+    color:var(--white);
+    margin-bottom:12px;
+    line-height:1.3;
+  }
+
+  .cta-sub{
+    font-size:16px;
+    color:var(--grey-soft);
+    opacity:0.75;
+    margin-bottom:36px;
+  }
+
+  .cta-btns{
+    display:flex;
+    gap:14px;
+    justify-content:center;
+    margin-bottom:32px;
+    flex-wrap:wrap;
+  }
+
+  .cta-btns .btn{padding:17px 36px;font-size:16px}
+
+  .cta-contact{
+    display:flex;
+    justify-content:center;
+    gap:28px;
+    flex-wrap:wrap;
+    font-size:13px;
+    color:var(--grey-soft);
+    opacity:0.65;
+  }
+  .cta-contact span{display:flex;align-items:center;gap:6px}
+  .cta-contact svg{width:15px;height:15px}
+
+  /* ===================== FOOTER ===================== */
+  footer{
+    background:var(--navy-darker);
+    border-top:2px solid var(--green-brand);
+    padding:26px 0;
+    text-align:center;
+  }
+  footer p{font-size:12px;color:var(--grey-soft);opacity:0.45}
+
+  /* ===================== MOBILE ===================== */
+  @media (max-width: 860px){
+    .wrap{padding:0 24px}
+
+    .hero{padding:48px 0 56px}
+    .hero-inner{gap:28px}
+    .brand-lockup{margin-bottom:0}
+    .hero-body{flex-direction:column;text-align:center;gap:16px}
+    .hero-text{max-width:100%}
+    .hero-name{font-size:30px}
+    .hero-role{font-size:15px}
+    .hero-tagline{margin-left:auto;margin-right:auto;font-size:14px}
+    .hero-ctas{justify-content:center}
+    .hero-visual{display:none}
+    .hero-pin-bg{width:140px;top:14%;right:6%;opacity:0.55}
+    .skyline{height:34%}
+    .pulse-rings{top:22%;right:14%}
+
+    .services{padding:48px 0}
+    .section-title{font-size:22px;text-align:center}
+    .services .section-label{text-align:center}
+    .services-grid{
+      grid-template-columns:repeat(2, minmax(0,1fr));
+      gap:12px;
+    }
+
+    .cases{padding:56px 0}
+    .cases-title{font-size:26px}
+    .cases-grid{grid-template-columns:1fr;gap:22px}
+
+    .plans{padding:48px 0}
+    .plans-title{font-size:24px}
+    .plans-grid{grid-template-columns:1fr;gap:20px}
+    .plan-card.featured{order:-1}
+
+    .cta{padding:64px 0}
+    .cta-title{font-size:24px}
+    .cta-btns{flex-direction:column}
+    .cta-btns .btn{width:100%;justify-content:center}
+    .cta-contact{flex-direction:column;gap:10px}
+  }
+
+  @media (max-width: 420px){
+    .wrap{padding:0 18px}
+    .before-after{gap:8px}
+    .ba-box{padding:12px 10px}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-digital-bg">
+    <div class="grid-lines"></div>
+
+    <svg class="skyline" viewBox="0 0 1200 300" preserveAspectRatio="none" fill="#5DCF5A" aria-hidden="true">
+      <rect x="0" y="180" width="40" height="120"/>
+      <rect x="50" y="140" width="55" height="160"/>
+      <rect x="115" y="200" width="35" height="100"/>
+      <rect x="160" y="120" width="45" height="180"/>
+      <rect x="215" y="165" width="60" height="135"/>
+      <rect x="285" y="100" width="38" height="200"/>
+      <rect x="330" y="190" width="50" height="110"/>
+      <rect x="850" y="150" width="45" height="150"/>
+      <rect x="905" y="190" width="35" height="110"/>
+      <rect x="950" y="110" width="55" height="190"/>
+      <rect x="1015" y="170" width="40" height="130"/>
+      <rect x="1065" y="130" width="48" height="170"/>
+      <rect x="1125" y="195" width="35" height="105"/>
+    </svg>
+
+    <div class="pulse-rings"><span></span><span></span><span></span></div>
+
+    <svg class="hero-pin-bg" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M40 2C23.43 2 10 15.43 10 32c0 22 30 64 30 64s30-42 30-64C70 15.43 56.57 2 40 2z" fill="#1A2E6F"/>
+      <path d="M40 6C25.65 6 14 17.65 14 32c0 19 26 56 26 56s26-37 26-56C66 17.65 54.35 6 40 6z" fill="#0D1B4B"/>
+      <circle cx="40" cy="32" r="14" fill="#FFFFFF"/>
+      <circle cx="40" cy="32" r="14" fill="none" stroke="#3DB54A" stroke-width="2"/>
+    </svg>
+  </div>
+
+  <div class="wrap hero-inner">
+
+    <!-- Logo centralizada no topo do hero -->
+    <div class="brand-lockup">
+      <svg class="brand-pin" viewBox="0 0 80 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M40 2C23.43 2 10 15.43 10 32c0 22 30 64 30 64s30-42 30-64C70 15.43 56.57 2 40 2z" fill="#FFFFFF"/>
+        <circle cx="40" cy="32" r="13" fill="#3DB54A"/>
+        <path d="M27 44 L40 37 L53 44 L40 51 Z" fill="#1A2E6F" opacity="0.6"/>
+      </svg>
+      <div class="brand-name"><span class="leste">LESTE</span><br><span class="maps">MAPS</span></div>
+    </div>
+
+    <!-- Conteúdo do hero: texto à esquerda, espaço para o pin de fundo à direita -->
+    <div class="hero-body">
+      <div class="hero-text">
+        <h1 class="hero-name">Anselmo Simão</h1>
+        <p class="hero-role">Consultor de Presença Digital</p>
+        <p class="hero-tagline">Colocamos o seu negócio no mapa — mais visibilidade, mais avaliações, mais clientes.</p>
+
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="https://wa.me/244939044755" aria-label="Falar via WhatsApp">
+            WhatsApp →
+          </a>
+          <a class="btn btn-outline" href="tel:+244939044755" aria-label="Ligar agora">
+            Ligar agora
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services">
+  <div class="wrap">
+    <p class="section-label">O que fazemos</p>
+    <h2 class="section-title">Cinco pilares de presença digital</h2>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8z"/>
+          <circle cx="12" cy="10" r="3"/>
+        </svg>
+        <p class="service-name">Google Maps</p>
+        <p class="service-desc">Mais visibilidade no Google</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <path d="M21 11.5a8.38 8.38 0 0 1-9 8.4 8.5 8.5 0 0 1-4-1L3 21l1.3-3.9a8.38 8.38 0 0 1-1-4A8.5 8.5 0 0 1 12 3a8.38 8.38 0 0 1 9 8.5z"/>
+        </svg>
+        <p class="service-name">WhatsApp Business</p>
+        <p class="service-desc">Conexão direta com clientes</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <polygon points="12 2 15 9 22 9 16.5 13.5 18.5 21 12 16.8 5.5 21 7.5 13.5 2 9 9 9"/>
+        </svg>
+        <p class="service-name">Gestão de Avaliações</p>
+        <p class="service-desc">Mais avaliações, mais confiança</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <rect x="3" y="3" width="18" height="18" rx="4"/>
+          <circle cx="12" cy="12" r="4"/>
+          <circle cx="17.5" cy="6.5" r="1"/>
+        </svg>
+        <p class="service-name">Redes Sociais</p>
+        <p class="service-desc">Conteúdo que atrai clientes</p>
+      </div>
+
+      <div class="service-card">
+        <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <polyline points="3 17 9 11 13 15 21 7"/>
+          <polyline points="14 7 21 7 21 14"/>
+        </svg>
+        <p class="service-name">Marketing Local</p>
+        <p class="service-desc">Estratégias que geram resultados</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section class="cases">
+  <div class="wrap">
+    <div class="cases-header">
+      <p class="section-label">Resultados reais</p>
+      <h2 class="cases-title">Casos de Estudo</h2>
+      <p class="cases-sub">Negócios reais que transformámos com presença digital estratégica</p>
+    </div>
+
+    <div class="cases-grid">
+
+      <!-- CASE 01 -->
+      <div class="case-card" data-case>
+        <svg class="case-pin-bg" viewBox="0 0 80 100" fill="none" aria-hidden="true">
+          <path d="M40 2C23.43 2 10 15.43 10 32c0 22 30 64 30 64s30-42 30-64C70 15.43 56.57 2 40 2z" fill="#FFFFFF"/>
+        </svg>
+        <div class="case-content">
+          <span class="case-badge">CASO #01 · ALIMENTAÇÃO</span>
+          <p class="case-name">Restaurante Sabor do Leste</p>
+          <p class="case-sector">Restauração · Saurimo, Angola</p>
+
+          <div class="before-after">
+            <div class="ba-box before">
+              <p class="ba-label">ANTES</p>
+              <p class="ba-item">Sem perfil no Google</p>
+              <p class="ba-item">0 avaliações online</p>
+              <p class="ba-item">Clientes só por indicação</p>
+            </div>
+            <div class="ba-box after">
+              <p class="ba-label">DEPOIS</p>
+              <p class="ba-item">Top 3 no Google Maps local</p>
+              <p class="ba-item">47 avaliações positivas</p>
+              <p class="ba-item">Reservas via WhatsApp</p>
+            </div>
+          </div>
+
+          <div class="arrow-divider">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="3 17 9 11 13 15 21 7"/>
+              <polyline points="14 7 21 7 21 14"/>
+            </svg>
+          </div>
+
+          <div class="metric">
+            <p class="metric-num">+60%</p>
+            <p class="metric-desc">aumento de contactos mensais em 90 dias</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CASE 02 -->
+      <div class="case-card" data-case>
+        <svg class="case-pin-bg" viewBox="0 0 80 100" fill="none" aria-hidden="true">
+          <path d="M40 2C23.43 2 10 15.43 10 32c0 22 30 64 30 64s30-42 30-64C70 15.43 56.57 2 40 2z" fill="#FFFFFF"/>
+        </svg>
+        <div class="case-content">
+          <span class="case-badge">CASO #02 · AUTOMÓVEL</span>
+          <p class="case-name">Oficina Auto Lunda</p>
+          <p class="case-sector">Mecânica & Lubrificação · Saurimo, Angola</p>
+
+          <div class="before-after">
+            <div class="ba-box before">
+              <p class="ba-label">ANTES</p>
+              <p class="ba-item">Invisível no Google</p>
+              <p class="ba-item">Sem avaliações registadas</p>
+              <p class="ba-item">Agenda vazia às segundas</p>
+            </div>
+            <div class="ba-box after">
+              <p class="ba-label">DEPOIS</p>
+              <p class="ba-item">1º resultado de pesquisa local</p>
+              <p class="ba-item">38 avaliações 5 estrelas</p>
+              <p class="ba-item">Agenda completa toda a semana</p>
+            </div>
+          </div>
+
+          <div class="arrow-divider">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="3 17 9 11 13 15 21 7"/>
+              <polyline points="14 7 21 7 21 14"/>
+            </svg>
+          </div>
+
+          <div class="metric">
+            <p class="metric-num">+85%</p>
+            <p class="metric-desc">novos clientes via pesquisa Google em 60 dias</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CASE 03 -->
+      <div class="case-card" data-case>
+        <svg class="case-pin-bg" viewBox="0 0 80 100" fill="none" aria-hidden="true">
+          <path d="M40 2C23.43 2 10 15.43 10 32c0 22 30 64 30 64s30-42 30-64C70 15.43 56.57 2 40 2z" fill="#FFFFFF"/>
+        </svg>
+        <div class="case-content">
+          <span class="case-badge">CASO #03 · SAÚDE</span>
+          <p class="case-name">Clínica Bem-Estar Leste</p>
+          <p class="case-sector">Medicina Geral & Consultas · Saurimo, Angola</p>
+
+          <div class="before-after">
+            <div class="ba-box before">
+              <p class="ba-label">ANTES</p>
+              <p class="ba-item">Sem presença digital</p>
+              <p class="ba-item">Marcações só presenciais</p>
+              <p class="ba-item">Baixa taxa de retorno</p>
+            </div>
+            <div class="ba-box after">
+              <p class="ba-label">DEPOIS</p>
+              <p class="ba-item">Perfil verificado no Google</p>
+              <p class="ba-item">Marcações via WhatsApp</p>
+              <p class="ba-item">+52 avaliações positivas</p>
+            </div>
+          </div>
+
+          <div class="arrow-divider">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="3 17 9 11 13 15 21 7"/>
+              <polyline points="14 7 21 7 21 14"/>
+            </svg>
+          </div>
+
+          <div class="metric">
+            <p class="metric-num">+120%</p>
+            <p class="metric-desc">aumento de marcações online em 45 dias</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLANOS ============ -->
+<section class="plans">
+  <div class="wrap">
+    <div class="plans-header">
+      <p class="section-label">Investimento</p>
+      <h2 class="plans-title">Pacotes dos serviços oferecidos</h2>
+      <p class="plans-sub">Escolha o plano certo para o estágio do seu negócio</p>
+    </div>
+
+    <div class="plans-grid">
+
+      <!-- PLANO BÁSICO -->
+      <div class="plan-card">
+        <p class="plan-name">Plano Básico</p>
+        <p class="plan-price">20.000 Kz</p>
+        <div class="plan-features">
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Criação do perfil no Google Maps
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Inserção da localização correta
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Adição de telefone e WhatsApp
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Horários de funcionamento
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Categoria do negócio
+          </p>
+        </div>
+        <a class="plan-cta" href="https://wa.me/244939044755?text=Olá%2C%20tenho%20interesse%20no%20Plano%20Básico" aria-label="Pedir Plano Básico via WhatsApp">Pedir este plano</a>
+      </div>
+
+      <!-- PLANO INTERMEDIÁRIO -->
+      <div class="plan-card featured">
+        <span class="plan-featured-badge">Mais escolhido</span>
+        <p class="plan-name">Plano Intermediário</p>
+        <p class="plan-price">30.000 Kz</p>
+        <div class="plan-features">
+          <p class="plan-feature inherited">Tudo do plano básico +</p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Fotografias do estabelecimento
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Descrição profissional da empresa
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Logótipo
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Configuração de mensagens
+          </p>
+        </div>
+        <a class="plan-cta" href="https://wa.me/244939044755?text=Olá%2C%20tenho%20interesse%20no%20Plano%20Intermediário" aria-label="Pedir Plano Intermediário via WhatsApp">Pedir este plano</a>
+      </div>
+
+      <!-- PLANO PREMIUM -->
+      <div class="plan-card">
+        <p class="plan-name">Plano Premium</p>
+        <p class="plan-price">50.000 Kz<span> +</span></p>
+        <div class="plan-features">
+          <p class="plan-feature inherited">Tudo do plano intermediário +</p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Gestão mensal do perfil
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Publicação de novidades
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Resposta a avaliações
+          </p>
+          <p class="plan-feature">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Otimização para aparecer melhor nas pesquisas locais
+          </p>
+        </div>
+        <a class="plan-cta" href="https://wa.me/244939044755?text=Olá%2C%20tenho%20interesse%20no%20Plano%20Premium" aria-label="Pedir Plano Premium via WhatsApp">Pedir este plano</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+  <svg class="cta-pin-bg" viewBox="0 0 80 100" fill="none" aria-hidden="true">
+    <path d="M40 2C23.43 2 10 15.43 10 32c0 22 30 64 30 64s30-42 30-64C70 15.43 56.57 2 40 2z" fill="#FFFFFF"/>
+    <circle cx="40" cy="32" r="13" fill="#0D1B4B"/>
+  </svg>
+
+  <div class="wrap cta-inner">
+    <h2 class="cta-title">Pronto para aparecer no mapa?</h2>
+    <p class="cta-sub">Fale connosco hoje e descubra como aumentar a sua visibilidade local</p>
+
+    <div class="cta-btns">
+      <a class="btn btn-primary" href="https://wa.me/244939044755" aria-label="Falar via WhatsApp">WhatsApp →</a>
+      <a class="btn btn-outline" href="tel:+244939044755" aria-label="Ligar agora">Ligar agora</a>
+    </div>
+
+    <div class="cta-contact">
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 6 12 13 2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+        contacto@lestemaps.com
+      </span>
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2C7.6 2 4 5.6 4 10c0 6 8 12 8 12s8-6 8-12c0-4.4-3.6-8-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+        Saurimo, Lunda Sul, Angola
+      </span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Leste Maps. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const cases = document.querySelectorAll('[data-case]');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  cases.forEach(c => observer.observe(c));
+</script>
+
+</body>
+</html>
